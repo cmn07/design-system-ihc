@@ -1,0 +1,40 @@
+.chat-input-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 2rem;
+  padding: 0.4rem 0.8rem;
+}
+
+.chat-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 1rem;
+  color: #333;
+  font-family: Inter;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 140%;
+}
+
+.chat-input::placeholder {
+  color: #afafaf;
+  font-family: Inter;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 140%; /* 22.4px */
+}
+
+.icon-button {
+  color: #000505;
+}
+
+.send-button {
+  border-radius: 16px;
+background: var(--secondary, #A584AA);
+}
+

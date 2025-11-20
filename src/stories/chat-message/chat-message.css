@@ -1,0 +1,38 @@
+.chat-message {
+  display: flex;
+  flex-direction: column;
+  margin: 8px 0;
+  color: var(--text, #000505);
+  font-family: Inter;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 140%; /* 22.4px */
+}
+
+.chat-message.received {
+  align-items: flex-start;
+}
+
+.chat-message.received .bubble {
+  border-radius: 0 30px 30px 30px;
+  background: var(--primary, #3b3355);
+  color: white;
+}
+
+.chat-message.sent {
+  align-items: flex-end;
+}
+
+.chat-message.sent .bubble {
+  border-radius: 30px 0 30px 30px;
+border: 1px solid rgba(0, 0, 0, 0.40);
+}
+
+.bubble {
+  max-width: 70%;
+  padding: 10px 14px;
+  position: relative;
+  word-wrap: break-word;
+}
+
